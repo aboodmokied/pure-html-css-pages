@@ -1,0 +1,15 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{min-height:100vh;background:#fff;display:flex;align-items:center;justify-content:center;padding:20px}
+.wrap{box-shadow:0 4px 12px rgba(0,0,0,.15);border-radius:6px;overflow:hidden}
+table{border-collapse:collapse;background:#faf9f2}
+th,td{padding:10px 20px;text-align:left;border:1px solid #d9d9c7;font-size:14px}
+thead th{background:linear-gradient(180deg,#8bc34a,#689f38);color:#fff;font-weight:600;border-color:#4b7f2a}
+tbody tr:nth-child(even){background:#f0efe3}
+.flag{display:inline-block;width:24px;height:16px;margin-right:8px;vertical-align:middle;border:1px solid #999}
+.flag-de{background:linear-gradient(to bottom,#000 33%,#dd0000 33% 66%,#ffcc00 66%)}
+.flag-mx{background:linear-gradient(to right,#006847 33%,#fff 33% 66%,#ce1126 66%)}
+.flag-uk{background:#012169;position:relative}
+.flag-uk::before,.flag-uk::after{content:"";position:absolute;inset:0}
+.flag-uk::before{background:linear-gradient(45deg,transparent 45%,#fff 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,#fff 45% 55%,transparent 55%)}
+.flag-uk::after{background:linear-gradient(to bottom,transparent 40%,#c8102e 40% 60%,transparent 60%),linear-gradient(to right,transparent 40%,#c8102e 40% 60%,transparent 60%)}
+input[type=checkbox]{width:14px;height:14px}

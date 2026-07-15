@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Login</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="login-card">
+  <div class="login-logo">
+    <div class="avatar">
+      <svg viewBox="0 0 64 64" width="60" height="60">
+        <circle cx="32" cy="22" r="10" fill="#f4a58a"/>
+        <path d="M12 60 C12 42, 52 42, 52 60 Z" fill="#8b5cf6"/>
+      </svg>
+    </div>
+    <div class="login-title">
+      <span class="login-text">LOGIN</span>
+      <svg class="cursor" viewBox="0 0 24 24" width="28" height="28"><path d="M4 2 L20 14 L13 15 L18 22 L15 24 L10 17 L4 20 Z" fill="#1e3a8a"/></svg>
+    </div>
+  </div>
+
+  <form onsubmit="handleLogin(event)">
+    <label>Username</label>
+    <input type="text" required/>
+    <label>Password</label>
+    <input type="password" required/>
+    <div class="row">
+      <label class="remember"><input type="checkbox"/> Remember Me</label>
+      <a href="#" class="forgot">Forget Password?</a>
+    </div>
+    <button type="submit">login</button>
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

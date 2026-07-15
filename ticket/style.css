@@ -1,0 +1,12 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Verdana,Arial,sans-serif}
+body{min-height:100vh;background:#111;display:flex;align-items:center;justify-content:center;padding:20px}
+.ticket{background:#4a4a4a;color:#d5d5d5;padding:28px 32px;border-radius:4px;max-width:520px;width:100%;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.ticket h1{font-size:22px;color:#a8a8a8;font-weight:400;margin-bottom:20px}
+.row{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:8px 0;font-size:14px;line-height:1.6}
+.label{color:#c9c9c9;font-style:italic}
+.value{color:#b0b0b0}
+.dot{display:inline-block;width:10px;height:10px;background:#4caf50;border-radius:50%;margin-right:4px;vertical-align:middle}
+.no-support{color:#ff2d2d;font-weight:700;text-decoration:underline}
+.link{color:#e6a04a;text-decoration:none}
+.link:hover{text-decoration:underline}
+.status{color:#e6a04a;font-weight:700}
